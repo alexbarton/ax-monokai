@@ -18,6 +18,7 @@ TARGETS = \
 	out/vivaldi.zip \
 
 ENVSUBST_TARGETS = \
+	out/herdr-app.json \
 	out/vscode-color-theme.json \
 	out/vscode-terminal.json \
 
@@ -70,6 +71,7 @@ everything: all optional
 
 check: all
 	grep -Fq 'color15, #f5f4f1, f5, f4, f1, 245, 244, 241' out/ax-monokai.csv
+	grep -Fq '"accent": "#868981",' out/herdr-app.json
 	grep -Fq 'export cursor="ff5820"' out/ax-monokai.inc.sh
 	grep -Fq 'palette = 13=#fb87ff' out/ghostty.conf
 	grep -Fq '<real>0.17254902</real>' out/AX-Monokai.itermcolors
@@ -175,6 +177,7 @@ $(ENVSUBST_TARGETS_INI): $(SOURCE) Makefile out/ax-monokai.inc.sh
 	printf "# $(TARGET_HEADER_FILE)\n\n" "$@" >>"$@"
 	bash -eu -o pipefail -c '. out/ax-monokai.inc.sh && cat assets/$(@F) | envsubst' >>"$@"
 
+out/herdr-app.json: assets/herdr-app.json
 out/vscode-color-theme.json: assets/vscode-color-theme.json
 out/vscode-terminal.json: assets/vscode-terminal.json
 

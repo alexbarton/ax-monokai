@@ -1,0 +1,32 @@
+{
+  "background": "#${background}",
+  "foreground": "#${foreground}",
+  "selection": "#${selection_background}",
+  "cursor": "#${cursor}",
+  "ansi": [
+    "#${color0}", "#${color1}", "#${color2}", "#${color3}", "#${color4}", "#${color5}", "#${color6}", "#${color7}",
+    "#${color8}", "#${color9}", "#${color10}", "#${color11}", "#${color12}", "#${color13}", "#${color14}", "#${color15}"
+  ],
+  "colors": {
+    "canvas": "#${color0}",
+    "chrome": "#${color0}",
+    "surface": "#${background}",
+    "popover": "#${color0}",
+    "raised": "#${gray3}",
+    "hover": "#${gray4}",
+    "selected": "#${gray5}",
+    "border": "#${gray3}",
+    "input": "#${color8}",
+    "muted": "#${gray10}",
+    "dim": "#${gray7}",
+    "accent": "#${gray8}",
+    "accent_foreground": "#${color15}",
+    "solid": "#${gray4}",
+    "solid_foreground": "#${foreground}",
+    "working": "#${color3}",
+    "blocked": "#${color1}",
+    "done": "#${color2}",
+    "idle": "#${color8}",
+    "unknown": "#${color8}"
+  }
+}

@@ -15,6 +15,7 @@ terminal emulators, text editors, web browsers, and more.
 - CSV (`out/ax-monokai.csv`)
 - foot (`out/foot.ini`)
 - Ghostty (`out/ghostty.conf`)
+- Herdr app (`out/herdr-app.json`)
 - iTerm2 (`out/AX-Monokai.itermcolors`)
 - Kitty (`out/kitty.conf`)
 - POSIX Shell (`out/ax-monokai.inc.sh`)
@@ -95,6 +96,21 @@ Therefore you have to:
 4. Copy the ones you need into your local configuration.
 
 More detailed notes for some targets are outlined below.
+
+### Herdr app
+
+Copy the theme into the `themes/` folder of the
+[Herdr app](https://herdr.dev), its file name becomes the theme name:
+
+```bash
+cp out/herdr-app.json ~/.config/herdr-app/themes/ax-monokai.json
+```
+
+Then select "ax-monokai" in the theme picker, or run:
+
+```bash
+herdr-app do app.theme --name ax-monokai
+```
 
 ### VS Code
 
