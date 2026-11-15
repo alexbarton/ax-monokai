@@ -19,6 +19,7 @@ TARGETS = \
 
 ENVSUBST_TARGETS = \
 	out/herdr-app.json \
+	out/t3-code.json \
 	out/vscode-color-theme.json \
 	out/vscode-terminal.json \
 
@@ -76,6 +77,7 @@ check: all
 	grep -Fq 'palette = 13=#fb87ff' out/ghostty.conf
 	grep -Fq '<real>0.17254902</real>' out/AX-Monokai.itermcolors
 	grep -Fq 'selection_background #0a5d78' out/kitty.conf
+	grep -Fq '"errorSurface": "#f9267226",' out/t3-code.json
 	unzip -l out/vivaldi.zip | grep -Fq 'settings.json'
 	grep -Fq '#fd971f' out/vscode-terminal.json
 	grep -Fq '"colorWindowBg": "#1e1f1c",' tmp/vivaldi/settings.json
@@ -178,6 +180,7 @@ $(ENVSUBST_TARGETS_INI): $(SOURCE) Makefile out/ax-monokai.inc.sh
 	bash -eu -o pipefail -c '. out/ax-monokai.inc.sh && cat assets/$(@F) | envsubst' >>"$@"
 
 out/herdr-app.json: assets/herdr-app.json
+out/t3-code.json: assets/t3-code.json
 out/vscode-color-theme.json: assets/vscode-color-theme.json
 out/vscode-terminal.json: assets/vscode-terminal.json
 

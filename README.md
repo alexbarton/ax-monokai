@@ -19,6 +19,7 @@ terminal emulators, text editors, web browsers, and more.
 - iTerm2 (`out/AX-Monokai.itermcolors`)
 - Kitty (`out/kitty.conf`)
 - POSIX Shell (`out/ax-monokai.inc.sh`)
+- T3 Code (`out/t3-code.json`)
 - Vivaldi (`out/vivaldi.zip`)
 - VS Code (`out/ax-monokai-<version>.vsix`, `out/vscode-color-theme.json`)
 - VS Code terminal (`out/vscode-terminal.json`)
@@ -111,6 +112,19 @@ Then select "ax-monokai" in the theme picker, or run:
 ```bash
 herdr-app do app.theme --name ax-monokai
 ```
+
+### T3 Code
+
+Either import the theme file in [T3 Code](https://t3.codes) via *Settings* →
+*Appearance* → *Add theme*, or publish it on the machine running the T3 Code
+server and make it the environment theme in one step:
+
+```bash
+t3 theme set out/t3-code.json --id ax-monokai
+```
+
+This copies the theme to `~/.t3/userdata/themes/ax-monokai.json`, and all
+connected clients switch to it.
 
 ### VS Code
 
