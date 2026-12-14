@@ -14,7 +14,7 @@
     "popover": "#${color0}",
     "raised": "#${gray3}",
     "hover": "#${gray4}",
-    "selected": "#${gray5}",
+    "selected": "#${gray3}",
     "border": "#${gray3}",
     "input": "#${color8}",
     "muted": "#${gray10}",
