@@ -7,10 +7,9 @@ assets/**
 AX-Monokai.conf
 Makefile
 images/palette.svg
-out/*.conf
-out/*.sh
-out/*.zip
-out/vscode-terminal.json
+import.sh
+out/**
+!out/vscode-color-theme.json
 palette-svg.sh
 README.md
 tmp/**
