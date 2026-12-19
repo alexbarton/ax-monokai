@@ -37,6 +37,9 @@ TARGET_HEADER_FILE = Generated file ($(SOURCE) -> %s), do not edit!
 
 VSCE_OPTIONS = --readme-path VSCode.md
 
+# Chrome/Chromium binary, used to render the social preview image.
+CHROME = /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
 # iTerm2 color keys ("_" becomes " ") and their AX-Monokai.conf variables.
 ITERM2_COLORS = \
 	Ansi_0_Color:color0 \
@@ -95,7 +98,7 @@ distclean: clean
 
 maintainer-clean: distclean
 
-.PHONY: all check clean distclean maintainer-clean palette
+.PHONY: all check clean distclean maintainer-clean palette social-preview
 
 # Generators
 
@@ -166,6 +169,17 @@ images/palette.svg: $(SOURCE) palette-svg.sh
 	./palette-svg.sh "$(SOURCE)" >"$@"
 
 palette: images/palette.svg
+
+tmp/social-preview.svg: $(SOURCE) Makefile assets/social-preview.svg out/ax-monokai.inc.sh
+	mkdir -p "$(@D)"
+	bash -eu -o pipefail -c '. out/ax-monokai.inc.sh && cat assets/$(@F) | envsubst' >"$@"
+
+images/social-preview.png: tmp/social-preview.svg images/logo.png
+	"$(CHROME)" --headless --hide-scrollbars --window-size=1280,640 \
+		--user-data-dir="$$(mktemp -d)" \
+		--screenshot="$(CURDIR)/$@" "file://$(CURDIR)/$<"
+
+social-preview: images/social-preview.png
 
 # Generic Generators
 

@@ -27,7 +27,9 @@ terminal emulators, text editors, web browsers, and more.
 ## Colors
 
 The palette image above is generated from `AX-Monokai.conf` by running
-`make palette`.
+`make palette`. The GitHub social preview image (`images/social-preview.png`) is
+rendered by running `make social-preview`, which requires Google Chrome (set
+`CHROME` to use another Chromium-based browser).
 
 ### Color palette
 

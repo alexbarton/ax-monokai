@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Alex' Monokai Color Scheme: AX-Monokai -->
+<!-- GitHub social preview, rendered by "make social-preview". -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+    .title { fill: #${color15}; font-size: 72px; font-weight: bold; }
+    .tagline { fill: #${foreground}; font-size: 26px; }
+    .code { fill: #${foreground}; font-size: 22px; }
+    .c { fill: #${gray7}; }
+    .k { fill: #${color1}; }
+    .f { fill: #${color2}; }
+    .p { fill: #${color3}; }
+    .t { fill: #${color14}; }
+    .s { fill: #${syntax_string}; }
+    .n { fill: #${syntax_constant}; }
+  </style>
+  <rect width="1280" height="640" fill="#${background}"/>
+
+  <!-- The logo has 62 px of transparent space at the top, 10 px at the left. -->
+  <image href="../images/logo.png" x="70" y="28" width="256" height="256"/>
+  <text x="76" y="326" class="title">AX-Monokai</text>
+  <text x="80" y="382" class="tagline">One color scheme for terminals,</text>
+  <text x="80" y="418" class="tagline">editors, browsers, and more</text>
+
+  <rect x="660" y="84" width="540" height="350" rx="12" fill="#${color0}" stroke="#${gray4}" stroke-width="2"/>
+  <circle cx="690" cy="112" r="8" fill="#${color1}"/>
+  <circle cx="716" cy="112" r="8" fill="#${color3}"/>
+  <circle cx="742" cy="112" r="8" fill="#${color2}"/>
+  <g class="code">
+    <text x="690" y="168"><tspan class="c"># One palette, many targets</tspan></text>
+    <text x="690" y="202"><tspan class="k">from</tspan> pathlib <tspan class="k">import</tspan> <tspan class="t">Path</tspan></text>
+    <text x="690" y="270"><tspan class="t">def</tspan> <tspan class="f">load</tspan>(<tspan class="p">name</tspan>: <tspan class="t">str</tspan>) -&gt; <tspan class="t">dict</tspan>:</text>
+    <text x="690" y="304">    text = <tspan class="t">Path</tspan>(name).<tspan class="f">read_text</tspan>()</text>
+    <text x="690" y="338">    <tspan class="k">return</tspan> <tspan class="f">parse</tspan>(text, <tspan class="p">base</tspan>=<tspan class="n">16</tspan>)</text>
+    <text x="690" y="406">theme = <tspan class="f">load</tspan>(<tspan class="s">"AX-Monokai.conf"</tspan>)</text>
+  </g>
+
+  <!-- ANSI palette: regular colors above their bright variants. -->
+  <g stroke="#${gray4}" stroke-width="2">
+    <rect x="80" y="478" width="126" height="36" rx="6" fill="#${color0}"/>
+    <rect x="222" y="478" width="126" height="36" rx="6" fill="#${color1}"/>
+    <rect x="364" y="478" width="126" height="36" rx="6" fill="#${color2}"/>
+    <rect x="506" y="478" width="126" height="36" rx="6" fill="#${color3}"/>
+    <rect x="648" y="478" width="126" height="36" rx="6" fill="#${color4}"/>
+    <rect x="790" y="478" width="126" height="36" rx="6" fill="#${color5}"/>
+    <rect x="932" y="478" width="126" height="36" rx="6" fill="#${color6}"/>
+    <rect x="1074" y="478" width="126" height="36" rx="6" fill="#${color7}"/>
+    <rect x="80" y="524" width="126" height="36" rx="6" fill="#${color8}"/>
+    <rect x="222" y="524" width="126" height="36" rx="6" fill="#${color9}"/>
+    <rect x="364" y="524" width="126" height="36" rx="6" fill="#${color10}"/>
+    <rect x="506" y="524" width="126" height="36" rx="6" fill="#${color11}"/>
+    <rect x="648" y="524" width="126" height="36" rx="6" fill="#${color12}"/>
+    <rect x="790" y="524" width="126" height="36" rx="6" fill="#${color13}"/>
+    <rect x="932" y="524" width="126" height="36" rx="6" fill="#${color14}"/>
+    <rect x="1074" y="524" width="126" height="36" rx="6" fill="#${color15}"/>
+  </g>
+</svg>

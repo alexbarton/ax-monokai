@@ -7,6 +7,7 @@ assets/**
 AX-Monokai.conf
 Makefile
 images/palette.svg
+images/social-preview.png
 import.sh
 out/**
 !out/vscode-color-theme.json
