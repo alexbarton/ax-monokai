@@ -1,5 +1,7 @@
 # AX-Monokai Color Scheme
 
+<img src="images/logo.png" alt="AX-Monokai logo" width="128" align="right">
+
 The *AX‑Monokai* project defines a unified color scheme inspired by various
 *Monokai*, *Molokai*, and related theme variants.
 
